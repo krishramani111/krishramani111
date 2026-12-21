@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90">
+  <defs><linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/></linearGradient></defs>
+  <style>
+    .mono { font-family: SFMono-Regular, Consolas, Menlo, monospace; font-size: 13px; fill: #64748b; letter-spacing: 3px; }
+    .run { animation: run 5s linear infinite; }
+    @keyframes run { from { transform: translateX(-1200px); } to { transform: translateX(1200px); } }
+  </style>
+  <rect x="0" y="20" width="1200" height="1" fill="#1e293b"/>
+  <rect class="run" x="0" y="19" width="1200" height="3" fill="url(#ln)"/>
+  <text x="600" y="62" text-anchor="middle" class="mono">THANKS FOR STOPPING BY  ·  LET'S BUILD SOMETHING  ·  KRISH RAMANI</text>
+</svg>

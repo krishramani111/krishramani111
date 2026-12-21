@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04060c"/>
+      <stop offset="1" stop-color="#0a1222"/>
+    </linearGradient>
+    <radialGradient id="cyan"><stop offset="0" stop-color="#22d3ee" stop-opacity=".45"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <radialGradient id="violet"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".45"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="lime"><stop offset="0" stop-color="#39d353" stop-opacity=".25"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/></radialGradient>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".55" stop-color="#a5f3fc"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045"/>
+    </pattern>
+    <linearGradient id="fadeGrid" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="gridMask"><rect width="1200" height="380" fill="url(#fadeGrid)"/></mask>
+    <clipPath id="card"><rect width="1200" height="380" rx="22"/></clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+    .mono { font-family: SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; }
+    .hud { font-size: 12px; fill: #64748b; letter-spacing: 3px; }
+    .name { font-size: 78px; font-weight: 800; letter-spacing: 1px; }
+    .lead { font-size: 26px; font-weight: 500; fill: #94a3b8; }
+    .word { font-size: 26px; font-weight: 700; fill: #22d3ee; opacity: 0; animation: cycle 12s infinite; }
+    .w2 { animation-delay: 3s; fill: #a78bfa; }
+    .w3 { animation-delay: 6s; fill: #39d353; }
+    .w4 { animation-delay: 9s; fill: #f472b6; }
+    @keyframes cycle {
+      0% { opacity: 0; transform: translateY(10px); }
+      4%, 21% { opacity: 1; transform: translateY(0); }
+      25%, 100% { opacity: 0; transform: translateY(-10px); }
+    }
+    .blob1 { animation: drift1 14s ease-in-out infinite alternate; }
+    .blob2 { animation: drift2 18s ease-in-out infinite alternate; }
+    .blob3 { animation: drift1 22s ease-in-out infinite alternate-reverse; }
+    @keyframes drift1 { to { transform: translate(120px, 40px); } }
+    @keyframes drift2 { to { transform: translate(-140px, -30px); } }
+    .in { opacity: 0; animation: rise .9s cubic-bezier(.2,.8,.2,1) forwards; }
+    .d1 { animation-delay: .1s; } .d2 { animation-delay: .35s; } .d3 { animation-delay: .6s; } .d4 { animation-delay: .85s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    .pulse { animation: pulse 1.8s ease-out infinite; transform-origin: 1003px 46px; }
+    @keyframes pulse { from { opacity: .8; transform: scale(1); } to { opacity: 0; transform: scale(3); } }
+    .spin { animation: spin 26s linear infinite; transform-origin: 985px 205px; }
+    .spinR { animation: spin 18s linear infinite reverse; transform-origin: 985px 205px; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .scan { animation: scan 6s linear infinite; }
+    @keyframes scan { from { transform: translateY(-40px); } to { transform: translateY(420px); } }
+    .chip rect { fill: #0f172a; stroke: #1e293b; }
+    .chip text { font-size: 13px; fill: #cbd5e1; font-weight: 600; }
+    .caret { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="380" fill="url(#bg)"/>
+    <circle class="blob1" cx="180" cy="80" r="260" fill="url(#violet)"/>
+    <circle class="blob2" cx="1000" cy="300" r="300" fill="url(#cyan)"/>
+    <circle class="blob3" cx="640" cy="380" r="220" fill="url(#lime)"/>
+    <rect width="1200" height="380" fill="url(#grid)" mask="url(#gridMask)"/>
+    <rect class="scan" x="0" y="0" width="1200" height="2" fill="#22d3ee" opacity=".08"/>
+
+    <!-- HUD -->
+    <text x="70" y="52" class="mono hud in d1">// KRISH_RAMANI.DEV  ·  v2026</text>
+    <circle class="pulse" cx="1003" cy="46" r="5" fill="#39d353"/>
+    <circle cx="1003" cy="46" r="5" fill="#39d353"/>
+    <text x="1018" y="51" class="mono hud" fill="#86efac" style="fill:#86efac">OPEN TO COLLAB</text>
+
+    <!-- Identity -->
+    <text x="68" y="168" class="sans name in d2" fill="url(#name)">Krish Ramani</text>
+    <text x="72" y="222" class="sans lead in d3">I build</text>
+    <g class="sans in d3">
+      <text x="166" y="222" class="word w1">mobile apps people love.</text>
+      <text x="166" y="222" class="word w2">fast, scalable APIs.</text>
+      <text x="166" y="222" class="word w3">AI-powered dev workflows.</text>
+      <text x="166" y="222" class="word w4">web products end to end.</text>
+    </g>
+
+    <!-- Chips -->
+    <g class="mono chip in d4">
+      <g transform="translate(70,268)"><rect width="92" height="34" rx="17"/><text x="46" y="22" text-anchor="middle">Flutter</text></g>
+      <g transform="translate(172,268)"><rect width="84" height="34" rx="17"/><text x="42" y="22" text-anchor="middle">Swift</text></g>
+      <g transform="translate(266,268)"><rect width="88" height="34" rx="17"/><text x="44" y="22" text-anchor="middle">Kotlin</text></g>
+      <g transform="translate(364,268)"><rect width="92" height="34" rx="17"/><text x="46" y="22" text-anchor="middle">NestJS</text></g>
+      <g transform="translate(466,268)"><rect width="96" height="34" rx="17"/><text x="48" y="22" text-anchor="middle">Next.js</text></g>
+      <g transform="translate(572,268)"><rect width="116" height="34" rx="17"/><text x="58" y="22" text-anchor="middle">Cloudflare</text></g>
+    </g>
+    <text x="70" y="342" class="mono hud in d4">MOBILE · BACKEND · WEB · CLOUD<tspan class="caret" fill="#22d3ee"> _</tspan></text>
+
+    <!-- Orbit monogram -->
+    <g>
+      <circle cx="985" cy="205" r="118" fill="none" stroke="#1e293b" stroke-width="1"/>
+      <g class="spin">
+        <circle cx="985" cy="205" r="118" fill="none" stroke="url(#ring)" stroke-width="2" stroke-dasharray="120 620" stroke-linecap="round"/>
+        <circle cx="985" cy="87" r="6" fill="#22d3ee"/>
+      </g>
+      <circle cx="985" cy="205" r="84" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 7"/>
+      <g class="spinR">
+        <circle cx="985" cy="205" r="84" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="60 470" stroke-linecap="round"/>
+        <circle cx="1069" cy="205" r="5" fill="#a78bfa"/>
+      </g>
+      <circle cx="985" cy="205" r="56" fill="#0b1324" stroke="url(#ring)" stroke-width="1.5"/>
+      <text x="985" y="221" text-anchor="middle" class="sans" font-size="44" font-weight="800" fill="url(#name)">KR</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="379" rx="22" fill="none" stroke="#1e293b"/>
+</svg>
