@@ -35,10 +35,10 @@
     .name { font-size: 78px; font-weight: 800; letter-spacing: 1px; }
     .lead { font-size: 26px; font-weight: 500; fill: #94a3b8; }
     .word { font-size: 26px; font-weight: 700; fill: #22d3ee; opacity: 0; animation: cycle 12s infinite; }
-    .w1 { opacity: 1; }
-    .w2 { animation-delay: 3s; fill: #a78bfa; }
-    .w3 { animation-delay: 6s; fill: #39d353; }
-    .w4 { animation-delay: 9s; fill: #f472b6; }
+    .w1 { opacity: 1; animation-delay: -.6s; }
+    .w2 { animation-delay: 2.4s; fill: #a78bfa; }
+    .w3 { animation-delay: 5.4s; fill: #39d353; }
+    .w4 { animation-delay: 8.4s; fill: #f472b6; }
     @keyframes cycle {
       0% { opacity: 0; transform: translateY(10px); }
       4%, 21% { opacity: 1; transform: translateY(0); }
