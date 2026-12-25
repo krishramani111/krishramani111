@@ -16,11 +16,11 @@
 
 I write hands-on, tested guides on **AI coding tools**: Claude Code, Codex CLI, MCP servers and how to trust what agents ship.
 
-<!-- BLOG-POST-LIST:START -->- [How the Creator of Claude Code Actually Uses It Now: Boris Cherny’s 12-Rule Playbook, Broken Down](https://medium.com/@krishramani111/how-the-creator-of-claude-code-actually-uses-it-now-boris-chernys-12-rule-playbook-broken-down-b517afa5139d?source=rss-859720ae4f43------2)
+<!-- BLOG-POST-LIST:START -->- [Six Shell Commands Burned 24,068 Tokens in Claude Code. A Zero-Dependency Hook Cut It by 91%.](https://medium.com/@krishramani111/six-shell-commands-burned-24-068-tokens-in-claude-code-a-zero-dependency-hook-cut-it-by-91-62dfe6466785?source=rss-859720ae4f43------2)
+- [How the Creator of Claude Code Actually Uses It Now: Boris Cherny’s 12-Rule Playbook, Broken Down](https://medium.com/@krishramani111/how-the-creator-of-claude-code-actually-uses-it-now-boris-chernys-12-rule-playbook-broken-down-b517afa5139d?source=rss-859720ae4f43------2)
 - [Claude Opus 5.6 Just Landed. 6 Things That Break If You Only Swap the Model ID.](https://medium.com/@krishramani111/claude-opus-5-6-just-landed-6-things-that-break-if-you-only-swap-the-model-id-72867198b85b?source=rss-859720ae4f43------2)
 - [I Tried Breaking My Own Local MCP Server. 4 Holes Fell in 10 Minutes.](https://medium.com/@krishramani111/i-tried-breaking-my-own-local-mcp-server-4-holes-fell-in-10-minutes-00a434901b4c?source=rss-859720ae4f43------2)
 - [Claude Code Spends 34,374 Tokens Before You Type. 13,021 of Them Are One Tool.](https://medium.com/@krishramani111/claude-code-spends-34-374-tokens-before-you-type-13-021-of-them-are-one-tool-42551f47a871?source=rss-859720ae4f43------2)
-- [ChatGPT and Codex in December: What&#39;s New, and 2 Codex CLI Commands That No Longer Exist](https://medium.com/@krishramani111/chatgpt-and-codex-in-december-whats-new-and-2-codex-cli-commands-that-no-longer-exist-8681dfff3cdc?source=rss-859720ae4f43------2)
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://medium.com/@krishramani111"><img src="https://img.shields.io/badge/Read%20all%20articles-→-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Read all articles" /></a>
